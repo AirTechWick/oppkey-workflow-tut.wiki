@@ -16,6 +16,8 @@
 
 `public/assets/img/`
 
-## File to Edit Navigation Menu
+## Files to Edit Navigation Menu
 
 `src/pug/mixins/Variables.png`
+
+`src/pug/mixins/common/FancyNav.pug`
