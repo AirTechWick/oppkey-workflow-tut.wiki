@@ -4,12 +4,12 @@
 
 `npm run publish` : Publishes the Website Online to gh-pages
 
-## Pages to Edit - Directories
+## Directories to Edit Pages
 
 `src/pug/mixins/homes/`
 	           
 `src/pug/mixins/pages/`
 
-## Images - Directory
+## Directory to add Images
 
 `public/assets/img/`
