@@ -6,9 +6,9 @@
 
 ## Pages to Edit Directories
 
-`src/pug/mixins/homes`
+`src/pug/mixins/homes/`
 	           
-`src/pug/mixins/pages`
+`src/pug/mixins/pages/`
 
 ## Images Directory
 
