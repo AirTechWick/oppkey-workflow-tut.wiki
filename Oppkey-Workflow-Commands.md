@@ -15,3 +15,7 @@
 ## Directory to add Images
 
 `public/assets/img/`
+
+## File to Edit Navigation Menu
+
+`src/pug/mixins/Variables.png`
