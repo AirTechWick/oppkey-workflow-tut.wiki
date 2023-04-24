@@ -2,6 +2,8 @@
 
 `npm start` : Runs the project locally
 
+`npm run live` : Builds your project to HTML before you publish online
+
 `npm run publish` : Publishes the Website Online to gh-pages
 
 ## Directories to Edit Pages
