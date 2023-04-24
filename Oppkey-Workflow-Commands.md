@@ -18,6 +18,6 @@
 
 ## Files to Edit Navigation Menu
 
-`src/pug/mixins/Variables.png`
+`src/pug/mixins/Variables.pug`
 
 `src/pug/mixins/common/FancyNav.pug`
