@@ -2,7 +2,7 @@
 
 `npm start` : Runs the project locally
 
-`npm run live` : Builds your project to HTML before you publish online
+`npm run live` : Builds your Gulp files to HTML before you publish online
 
 _commit local changes before publishing_
 
