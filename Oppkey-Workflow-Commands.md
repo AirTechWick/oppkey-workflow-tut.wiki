@@ -4,7 +4,7 @@
 
 `npm run live` : Builds your project to HTML before you publish online
 
-* commit and push before publishing
+_commit local changes before publishing_
 
 `npm run publish` : Publishes the Website Online to gh-pages
 
