@@ -14,6 +14,11 @@ _commit local changes before publishing_
 	           
 `src/pug/mixins/pages/`
 
+`src/pug/homes/`
+
+`src/pug/pages/`
+
+
 ## Directory to add Images
 
 `public/assets/img/`
