@@ -10,9 +10,13 @@ _commit local changes before publishing_
 
 ## Directories to Edit Pages
 
+### Main Content for Pages
+
 `src/pug/mixins/homes/`
 	           
 `src/pug/mixins/pages/`
+
+### Files to Duplicate
 
 `src/pug/homes/`
 
