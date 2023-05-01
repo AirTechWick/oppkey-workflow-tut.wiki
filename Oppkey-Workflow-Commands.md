@@ -27,7 +27,7 @@ _commit local changes before publishing_
 
 `public/assets/img/`
 
-## Files to Edit Navigation Menu
+## Files to Edit Navigation Menu : Required to Build HTML
 
 `src/pug/mixins/Variables.pug`
 
