@@ -32,3 +32,7 @@ _commit local changes before publishing_
 `src/pug/mixins/Variables.pug`
 
 `src/pug/mixins/common/FancyNav.pug`
+
+Tips:
+
+* Might need to `Ctrl+Shift+R` to Hard Reload a Website if you don't see changes
