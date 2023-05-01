@@ -16,7 +16,7 @@ _commit local changes before publishing_
 	           
 `src/pug/mixins/pages/`
 
-### Files to Duplicate
+### Files to Duplicate -> Required to Build HTML
 
 `src/pug/homes/`
 
@@ -27,7 +27,7 @@ _commit local changes before publishing_
 
 `public/assets/img/`
 
-## Files to Edit Navigation Menu : Required to Build HTML
+## Files to Edit Navigation Menu
 
 `src/pug/mixins/Variables.pug`
 
